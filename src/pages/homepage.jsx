@@ -5,7 +5,7 @@ import { FaInstagram } from "react-icons/fa";
 import { BsTwitterX } from "react-icons/bs";
 import { FaLinkedin } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
-import pics from "../picture/WhatsApp Image 2026-03-14 at 09.42.55.jpeg";
+import pics from "../picture/divine.jpeg";
 import Aboutus from "../component/aboutus.jsx";
 import Projectcomponent from "../component/projectcomponent";
 import Contactus from "./contactus";
