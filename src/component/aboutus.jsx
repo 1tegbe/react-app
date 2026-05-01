@@ -8,27 +8,28 @@ import { FaGitAlt } from "react-icons/fa";
 const Aboutus= () => {
     return(
     <>  
-   <div className="bg-zinc-900 h-73  place-self-center w-250 rounded-2xl  shadow-sm shadow-neutral-500 dark:shadow-black lg:w-300 sm:w-150 sm:h-101">
-      <h1 className="text-white p-5 text-2xl font-[manrope] font-bold uppercase">About Me</h1>
-      <p className="text-white  mx-6 font-[inter] text-xl mb-3 ">
-        I’m Akinlade Divine Itegbeyanevesho, a passionate Frontend Developer and a 200-level Software Engineering student at Babcock University, Nigeria. <br /> I specialize in building responsive and modern web applications using React, JavaScript, and Tailwind CSS. <br />
+    
+   <div className="bg-zinc-900 md:h-80  place-self-center md:w-260 sm:p-1 dark:shadow-xl rounded-2xl  shadow-xl shadow-black dark:shadow-black  lg:w-300 sm:w-full sm:h-102">
+      <h1 className="text-white p-4 md:text-2xl font-[manrope] font-bold uppercase">About Me</h1>
+      <p className="text-white md:px-10  font-[inter] md:text-xl sm:text-md mb-3 ">
+        I’m Akinlade Divine  <span className="border-b-2 border-white cursor-pointer hover:text-blue-700">Itegbeyanevesho</span>, a passionate Full stack Developer and a 200-level Software Engineering student at Babcock University, Nigeria. <br /> I specialize in building responsive and modern web applications using React, JavaScript,  Tailwind CSS, Node.js, Expressa  and Mongodb  <br />
 
-I enjoy transforming ideas into functional and visually appealing digital experiences. My focus is on creating clean, interactive, and user-friendly <br /> interfaces that work seamlessly across all devices while continuously improving my frontend development skills.
+I enjoy transforming ideas into functional and visually appealing digital experiences. My focus is on creating clean, interactive, and user-friendly <br /> interfaces that work seamlessly across all devices while continuously improving my frontend  and and Backend development skills.
       </p>
       
-      </div>
-      <div className=" md:flex hg:flex   my-1 justify-center  dark:text-neutral-400 sm:my-10">
-      <div className="bg-zinc-900 lg:w-130 lg:h-80 rounded-xl  shadow-sm shadow shadow-neutral-500 dark:shadow-black sm:h-70 sm:w-120  sm:my-10">
-    <h1 className="text-white p-7 text-2xl font-[manrope] font-bold uppercase ">Education </h1> 
-    <p className="text-white px-10 text-xl font-[inter]">
+    </div>
+    <div className=" md:flex lg:flex  sm:flex space-y-10 sm:flex-col-1 justify-center dark:text-neutral-400 sm:my-10">
+    <div className="bg-zinc-900 md:w-150 lg:h-80 rounded-xl  shadow-xl shadow shadow-black dark:shadow-xl dark:shadow-black sm:h-70 sm:w-full sm:mb-10 ">
+    <h1 className="text-white md:p-7 sm:p-3 md:text-2xl sm:text-xl font-[manrope] font-bold uppercase">Education </h1> 
+    <p className="text-white px-10 md:text-xl sm:text-md sm:pb-10 font-[inter] ">
 
-• Babcock University, Nigeria – B.Sc. Software Engineering <br /> (2023 – Present, 200 Level) <br />
+• Babcock University, Nigeria – B.Sc. Software Engineering <br /> (2024 – Present, 200 Level) <br />
 • Senior Secondary School Certificate Examination (SSCE) – Completed
     </p>
       </div>
-      <div className="bg-zinc-900 lg:w-130 lg:h-80 rounded-xl mx-10 shadow-sm shadow shadow-neutral-500 dark:shadow-black  sm:h-70 sm:w-120 md:my-0 sm:justify-self-center sm:my-10">
-    <h1 className="text-white p-7 text-2xl font-[manrope] font-bold uppercase m-0">Certification & Courses </h1>
-     <p className="text-white px-10 text-xl font-[inter]">
+      <div className="bg-zinc-900 md:w-150 md:h-80 rounded-xl md:ml-10 shadow-xl shadow dark:shadow-xl shadow-black dark:shadow-black  sm:h-70 sm:w-full  sm:justify-self-center sm:mb-30">
+    <h1 className="text-white p-7 md:text-2xl sm:text-xl font-[manrope] font-bold uppercase ">Certification & Courses </h1>
+     <p className="text-white  px-10 md:text-xl sm:text-sm font-[inter]">
 
 • Front-End Web development program [ALX Africa] <br />
 • National Senior Certificate [Freecodecamp] <br />
@@ -37,18 +38,35 @@ I enjoy transforming ideas into functional and visually appealing digital experi
     </p>
       </div>
       </div>
-         <div className="bg-zinc-900 md:h-80  md:w-300 justify-self-center rounded-2xl border-white mb-10 shadow-sm shadow shadow-neutral-500 dark:shadow-black lg:w-300 sm:h-40 sm:w-150">
-      <h1 className="text-white p-7 text-2xl font-[manrope] font-bold ">Skills & Technologies </h1>
- <div className="flex bg-white ">
-      <a href=""><IoLogoHtml5 className=" md:h-40 md:w-40 ml-10 rounded-lg sm:h-20 sm:w-20" /> </a>
-       <a href=""><FaCss3Alt className="md:h-40 md:w-40 ml-20 rounded-lg sm:h-20 sm:w-20"  /></a>
-       <a href=""><BsJavascript className=" md:h-40 md:w-40 ml-20 rounded-lg sm:h-20 sm:w-20"   /></a>
-       <a href=""><FaReact className="md:h-40 md:w-40 ml-20 rounded-lg sm:h-20 sm:w-20"   /></a>
-       <a href=""><SiTailwindcss className=" md:h-40 md:w-40 ml-20 rounded-lg sm:h-20 sm:w-20"   /></a>
-       <a href=""><FaBootstrap className=" md:h-40 md:w-40 ml-20 rounded-lg sm:h-20 sm:w-20"  /></a>
-       <a href=""><FaGitAlt className=" md:h-40 md:w-40 mx-20 rounded-lg sm:h-20 sm:w-20 hover:text-gray-300"    /></a>
-      </div>
-      </div>
+       <div className="bg-zinc-900 rounded-2xl shadow-xl shadow-black w-full mx-auto my-10 lg:max-w-5xl">
+  <h1 className="text-white p-4 md:p-7 text-lg md:text-2xl font-[manrope] font-bold">
+    Skills & Technologies
+  </h1>
+
+  <div className="flex flex-wrap justify-center gap-4 md:gap-8 px-4 pb-6">
+    <a href="https://html.com/">
+      <IoLogoHtml5 className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="https://www.w3.org/Style/CSS/Overview.en.html">
+      <FaCss3Alt className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="">
+      <BsJavascript className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="">
+      <FaReact className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="">
+      <SiTailwindcss className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="">
+      <FaBootstrap className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity" />
+    </a>
+    <a href="">
+      <FaGitAlt className="h-12 w-12 md:h-20 md:w-20 hover:opacity-75 transition-opacity hover:text-gray-300" />
+    </a>
+  </div>
+</div>
     </>
  )
 } 
